@@ -1,0 +1,441 @@
+/*=====================================================
+        CAFEPLAY1783
+        HOJA DE ESTILOS PROFESIONAL
+======================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f1ea;
+    color:#333;
+}
+
+/*========================
+        HEADER
+=========================*/
+
+header{
+
+    width:100%;
+
+    background:#3E2723;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 60px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.30);
+
+}
+
+/*========================
+        LOGO
+=========================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    margin-right:15px;
+
+    border:3px solid #D7CCC8;
+
+}
+
+.logo h1{
+
+    color:white;
+
+    font-size:30px;
+
+    letter-spacing:2px;
+
+}
+
+/*========================
+        MENU
+=========================*/
+
+nav ul{
+
+    list-style:none;
+
+    display:flex;
+
+}
+
+nav ul li{
+
+    margin-left:25px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.4s;
+
+    padding:10px;
+
+}
+
+nav ul li a:hover{
+
+    background:#8D6E63;
+
+    border-radius:8px;
+
+    color:#FFD54F;
+
+}
+
+/*========================
+        BANNER
+=========================*/
+
+.banner{
+
+    width:100%;
+
+    height:100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("../img/banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.contenido-banner{
+
+    color:white;
+
+}
+
+.contenido-banner h2{
+
+    font-size:60px;
+
+    margin-bottom:25px;
+
+}
+
+.contenido-banner p{
+
+    font-size:23px;
+
+    margin-bottom:35px;
+
+}
+
+/*========================
+        BOTON
+=========================*/
+
+.boton{
+
+    background:#8B5E3C;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 45px;
+
+    border-radius:10px;
+
+    transition:.4s;
+
+    font-size:20px;
+
+    display:inline-block;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+.boton:hover{
+
+    background:#5D4037;
+
+    transform:scale(1.05);
+
+}
+
+/*========================
+        SECCIONES
+=========================*/
+
+section{
+
+    padding:80px;
+
+}
+
+.nosotros{
+
+    text-align:center;
+
+}
+
+.nosotros h2{
+
+    font-size:40px;
+
+    color:#4E342E;
+
+    margin-bottom:30px;
+
+}
+
+.nosotros p{
+
+    font-size:20px;
+
+    line-height:35px;
+
+    max-width:1000px;
+
+    margin:auto;
+
+}
+
+/*========================
+        PRODUCTOS
+=========================*/
+
+.productos{
+
+    background:#FFF8E7;
+
+}
+
+.productos h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    color:#4E342E;
+
+    margin-bottom:45px;
+
+}
+
+.contenedor-productos{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.tarjeta{
+
+    width:290px;
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    transition:.4s;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.tarjeta img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.tarjeta h3{
+
+    color:#4E342E;
+
+    padding:15px;
+
+}
+
+.tarjeta p{
+
+    padding:0 15px;
+
+    line-height:28px;
+
+}
+
+.tarjeta h4{
+
+    color:#A0522D;
+
+    font-size:24px;
+
+    padding:15px;
+
+}
+
+.tarjeta .boton{
+
+    margin:15px;
+
+}
+
+/*========================
+        FOOTER
+=========================*/
+
+footer{
+
+    background:#3E2723;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+footer h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    line-height:30px;
+
+}
+
+/*========================
+        FORMULARIOS
+=========================*/
+
+form{
+
+    width:70%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 0 20px rgba(0,0,0,.20);
+
+}
+
+label{
+
+    font-weight:bold;
+
+    color:#4E342E;
+
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:8px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+button{
+
+    border:none;
+
+}
